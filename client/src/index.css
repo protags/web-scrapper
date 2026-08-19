@@ -1,0 +1,32 @@
+@import "tailwindcss";
+
+@layer utilities {
+  .font-mono {
+    font-family: 'JetBrains Mono', monospace;
+  }
+}
+
+/* ── Clean dark background ── */
+body {
+  background: #0a0a0b;
+}
+
+/* ── Sleek Scrollbar ── */
+* {
+  scrollbar-width: thin;
+  scrollbar-color: #1a1a1f transparent;
+}
+::-webkit-scrollbar { width: 5px; height: 5px; }
+::-webkit-scrollbar-track { background: transparent; }
+::-webkit-scrollbar-thumb { background: #1a1a1f; border-radius: 9999px; }
+::-webkit-scrollbar-thumb:hover { background: #2a2a30; }
+::-webkit-scrollbar-corner { background: transparent; }
+
+/* ── Fade-in ── */
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(6px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+.animate-fadeIn {
+  animation: fadeIn 0.3s ease-out both;
+}

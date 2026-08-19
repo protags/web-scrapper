@@ -1,0 +1,14 @@
+{
+  "name": "omni-scraper-fullstack",
+  "version": "2.0.0",
+  "description": "Full-Stack Web Scraper & Open API Extractor (React, Vite, Tailwind v4, Express, Playwright)",
+  "scripts": {
+    "start": "npm --prefix backend start",
+    "server": "npm --prefix backend start",
+    "backend": "npm --prefix backend start",
+    "client": "npm --prefix client run dev",
+    "dev": "npm --prefix backend start & npm --prefix client run dev",
+    "build": "npm --prefix client run build",
+    "postinstall": "npm --prefix backend install && npm --prefix client install"
+  }
+}
